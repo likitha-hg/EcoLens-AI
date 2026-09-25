@@ -1,0 +1,6 @@
+{
+  "name": "EcoLens AI",
+  "description": "AI-powered environmental intelligence platform for real-time atmospheric observability, geospatial sensor fusion, and citizen reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
